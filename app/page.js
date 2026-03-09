@@ -1,10 +1,13 @@
-import Image from "next/image";
-import Posts from "./posts/page";
+import Home from "@/components/Home";
 
-export default function Home() {
-return (
-  <>
-  <Posts/>
-  </>
-)
+export const metadata={
+  title:"Homepage - Commerce.com"
+}
+
+export default function HomeRoute() {
+  return (
+    <>
+      <Home />
+    </>
+  );
 }
